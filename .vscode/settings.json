@@ -1,7 +1,7 @@
 {
     "java.project.sourcePaths": [
-        "Praktikum"
+        "src"
     ],
-    "java.project.outputPath": "Praktikum/out",
+    "java.project.outputPath": "out",
     "java.configuration.updateBuildConfiguration": "automatic"
 }

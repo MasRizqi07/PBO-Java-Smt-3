@@ -8,10 +8,10 @@
             "args": [
                 "-NoProfile",
                 "-Command",
-                "New-Item -ItemType Directory -Force -Path 'out' | Out-Null; & javac -encoding UTF-8 -d 'out' Antrian.java Karyawan.java Kendaraan.java Obat.java Pasien.java Produk.java Toko.java; exit $LASTEXITCODE"
+                "New-Item -ItemType Directory -Force -Path 'out' | Out-Null; $files = Get-ChildItem -Path 'src' -Recurse -Filter '*.java' | ForEach-Object { $_.FullName }; & javac -encoding UTF-8 -d 'out' @files; exit $LASTEXITCODE"
             ],
             "options": {
-                "cwd": "${workspaceFolder}\\Praktikum"
+                "cwd": "${workspaceFolder}"
             },
             "problemMatcher": "$javac",
             "group": {
@@ -31,7 +31,7 @@
             "dependsOn": "Compile Java Programs",
             "dependsOrder": "sequence",
             "options": {
-                "cwd": "${workspaceFolder}\\Praktikum"
+                "cwd": "${workspaceFolder}"
             },
             "presentation": {
                 "reveal": "always",
@@ -47,13 +47,29 @@
             "type": "pickString",
             "description": "Pilih program Java yang ingin dijalankan",
             "options": [
-                "Antrian",
-                "Karyawan",
-                "Kendaraan",
-                "Obat",
-                "Pasien",
-                "Produk",
-                "Toko"
+                "bab2.Toko",
+                "bab2.Produk",
+                "bab2.Karyawan",
+                "bab2.Kendaraan",
+                "bab3.Pasien",
+                "bab3.Obat",
+                "bab3.Antrian",
+                "bab3.AntrianBaru",
+                "bab4.PerpustakaanArrayList",
+                "bab4.KelolaAnggotaHashMap",
+                "bab5.enkapsulasi.Mekanik",
+                "bab5.asosiasi.MainAsosiasi",
+                "bab5.komposisi.BengkelKomposisi",
+                "bab5.relasi.MainRelasi",
+                "bab5.bengkelcrud.MainBengkelCRUD",
+                "bab6.menumakanan.MainMenuRestoran",
+                "bab6.pesanan.MainOverloadingPesanan",
+                "bab6.login.MainLoginRestoran",
+                "bab7.karyawan.MainKaryawan",
+                "bab7.transportasi.MainTransportasiAbstract",
+                "bab7.soal4.MainTransportasiInterface",
+                "studikasus.rentalmobil.Main",
+                "studikasus.sistemakademik.Main"
             ]
         }
     ]

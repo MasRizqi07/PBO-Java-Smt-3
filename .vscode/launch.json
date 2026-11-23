@@ -3,77 +3,253 @@
     "configurations": [
         {
             "type": "java",
-            "name": "Debug Antrian",
+            "name": "Debug bab2.Toko",
             "request": "launch",
-            "mainClass": "Antrian",
+            "mainClass": "bab2.Toko",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
         },
         {
             "type": "java",
-            "name": "Debug Karyawan",
+            "name": "Debug bab2.Produk",
             "request": "launch",
-            "mainClass": "Karyawan",
+            "mainClass": "bab2.Produk",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
         },
         {
             "type": "java",
-            "name": "Debug Kendaraan",
+            "name": "Debug bab2.Karyawan",
             "request": "launch",
-            "mainClass": "Kendaraan",
+            "mainClass": "bab2.Karyawan",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
         },
         {
             "type": "java",
-            "name": "Debug Obat",
+            "name": "Debug bab2.Kendaraan",
             "request": "launch",
-            "mainClass": "Obat",
+            "mainClass": "bab2.Kendaraan",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
         },
         {
             "type": "java",
-            "name": "Debug Pasien",
+            "name": "Debug bab3.Pasien",
             "request": "launch",
-            "mainClass": "Pasien",
+            "mainClass": "bab3.Pasien",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
         },
         {
             "type": "java",
-            "name": "Debug Produk",
+            "name": "Debug bab3.Obat",
             "request": "launch",
-            "mainClass": "Produk",
+            "mainClass": "bab3.Obat",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
         },
         {
             "type": "java",
-            "name": "Debug Toko",
+            "name": "Debug bab3.Antrian",
             "request": "launch",
-            "mainClass": "Toko",
+            "mainClass": "bab3.Antrian",
             "classPaths": [
-                "${workspaceFolder}\\Praktikum\\out"
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab3.AntrianBaru",
+            "request": "launch",
+            "mainClass": "bab3.AntrianBaru",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab4.PerpustakaanArrayList",
+            "request": "launch",
+            "mainClass": "bab4.PerpustakaanArrayList",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab4.KelolaAnggotaHashMap",
+            "request": "launch",
+            "mainClass": "bab4.KelolaAnggotaHashMap",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab5.enkapsulasi.Mekanik",
+            "request": "launch",
+            "mainClass": "bab5.enkapsulasi.Mekanik",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab5.asosiasi.MainAsosiasi",
+            "request": "launch",
+            "mainClass": "bab5.asosiasi.MainAsosiasi",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab5.komposisi.BengkelKomposisi",
+            "request": "launch",
+            "mainClass": "bab5.komposisi.BengkelKomposisi",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab5.relasi.MainRelasi",
+            "request": "launch",
+            "mainClass": "bab5.relasi.MainRelasi",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab5.bengkelcrud.MainBengkelCRUD",
+            "request": "launch",
+            "mainClass": "bab5.bengkelcrud.MainBengkelCRUD",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab6.menumakanan.MainMenuRestoran",
+            "request": "launch",
+            "mainClass": "bab6.menumakanan.MainMenuRestoran",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab6.pesanan.MainOverloadingPesanan",
+            "request": "launch",
+            "mainClass": "bab6.pesanan.MainOverloadingPesanan",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab6.login.MainLoginRestoran",
+            "request": "launch",
+            "mainClass": "bab6.login.MainLoginRestoran",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab7.karyawan.MainKaryawan",
+            "request": "launch",
+            "mainClass": "bab7.karyawan.MainKaryawan",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab7.transportasi.MainTransportasiAbstract",
+            "request": "launch",
+            "mainClass": "bab7.transportasi.MainTransportasiAbstract",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug bab7.soal4.MainTransportasiInterface",
+            "request": "launch",
+            "mainClass": "bab7.soal4.MainTransportasiInterface",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug studikasus.rentalmobil.Main",
+            "request": "launch",
+            "mainClass": "studikasus.rentalmobil.Main",
+            "classPaths": [
+                "${workspaceFolder}\\out"
+            ],
+            "console": "integratedTerminal",
+            "preLaunchTask": "Compile Java Programs"
+        },
+        {
+            "type": "java",
+            "name": "Debug studikasus.sistemakademik.Main",
+            "request": "launch",
+            "mainClass": "studikasus.sistemakademik.Main",
+            "classPaths": [
+                "${workspaceFolder}\\out"
             ],
             "console": "integratedTerminal",
             "preLaunchTask": "Compile Java Programs"
