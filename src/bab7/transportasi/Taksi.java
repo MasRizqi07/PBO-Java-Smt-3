@@ -12,7 +12,8 @@ public class Taksi extends Transportasi {
 
     @Override
     public void caraPemesanan() {
-        System.out.println("Pemesanan    : Order online via aplikasi mobile atau stop langsung di pangkalan resmi (sistem argo).");
+        System.out.println(
+                "Pemesanan    : Order online via aplikasi mobile atau stop langsung di pangkalan resmi (sistem argo).");
     }
 
     @Override

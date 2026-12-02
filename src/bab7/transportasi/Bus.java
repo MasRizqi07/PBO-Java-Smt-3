@@ -12,12 +12,13 @@ public class Bus extends Transportasi {
 
     @Override
     public void caraPemesanan() {
-        System.out.println("Pemesanan    : Naik dari halte resmi (" + tipeLayananBus + ") dan tap kartu uang elektronik (E-Money/QRIS).");
+        System.out.println("Pemesanan    : Naik dari halte resmi (" + tipeLayananBus
+                + ") dan tap kartu uang elektronik (E-Money/QRIS).");
     }
 
     @Override
     public double hitungTarif() {
-        // Tarif flat untuk jarak <= 25 km, ditambah ekstra Rp 3.000 jika rute jarak jauh
+
         return (getJarakTempuhKm() <= 25.0) ? tarifFlat : tarifFlat + 3000.0;
     }
 }

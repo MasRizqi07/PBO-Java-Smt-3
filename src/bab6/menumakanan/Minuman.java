@@ -1,7 +1,6 @@
 package bab6.menumakanan;
 
 public class Minuman extends MenuMakanan {
-    // Atribut khusus Minuman
     private boolean dingin;
     private String ukuranGelas;
 

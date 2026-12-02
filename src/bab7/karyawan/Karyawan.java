@@ -3,7 +3,6 @@ package bab7.karyawan;
 public abstract class Karyawan {
     private static int totalKaryawan = 0;
 
-    // Bab V: Encapsulation atribut private
     private String namaLengkap;
     private String id;
     private boolean aktif;
@@ -51,19 +50,18 @@ public abstract class Karyawan {
         return totalKaryawan;
     }
 
-    // Bab VII: Tiga method abstract sesuai instruksi soal
     public abstract String nama();
+
     public abstract String idKaryawan();
+
     public abstract boolean statusAktif();
 
-    // Bab VII: Method non-abstract menggunakan operator ternary
     public void tampilkanData() {
         String labelStatus = statusAktif() ? "AKTIF (Bertugas)" : "NON-AKTIF (Cuti/Libur)";
         System.out.printf("ID: %-8s | Nama: %-22s | Status: %s%n",
                 idKaryawan(), nama(), labelStatus);
     }
 
-    // Bab VI: Overloading method non-abstract
     public void tampilkanData(String departemen) {
         tampilkanData();
         System.out.println("   -> Penempatan Divisi: " + departemen);

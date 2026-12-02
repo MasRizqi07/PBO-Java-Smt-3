@@ -13,7 +13,8 @@ public class Taksi implements Transportasi, Pembayaran {
 
     @Override
     public void bergerak() {
-        System.out.println("[TAKSI - " + namaArmada + "] Melaju di jalan raya mengantar penumpang sejauh " + jarakKm + " " + SATUAN_JARAK + ".");
+        System.out.println("[TAKSI - " + namaArmada + "] Melaju di jalan raya mengantar penumpang sejauh " + jarakKm
+                + " " + SATUAN_JARAK + ".");
     }
 
     @Override
@@ -24,6 +25,7 @@ public class Taksi implements Transportasi, Pembayaran {
     @Override
     public void bayar() {
         double totalBayar = hitungTarif() + BIAYA_ADMIN_TRANSAKSI;
-        System.out.printf("   -> Pembayaran Taksi via %-10s | Tarif + Admin: Rp %,.2f [LUNAS]%n", metodeBayar, totalBayar);
+        System.out.printf("   -> Pembayaran Taksi via %-10s | Tarif + Admin: Rp %,.2f [LUNAS]%n", metodeBayar,
+                totalBayar);
     }
 }

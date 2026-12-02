@@ -12,7 +12,7 @@ public class MainTransportasiInterface {
         System.out.println("=== SIMULASI MULTI-INTERFACE TRANSPORTASI & PEMBAYARAN ===");
         System.out.print("Masukkan Jarak Perjalanan (km): ");
         double jarak = scanner.nextDouble();
-        scanner.nextLine(); // Bersihkan newline buffer
+        scanner.nextLine();
 
         Taksi taksi = new Taksi("Express Taxi", jarak, "QRIS");
         Bus bus = new Bus("Trans Jatim Koridor 1", jarak, "EM-889012");
@@ -25,7 +25,7 @@ public class MainTransportasiInterface {
         System.out.println("\n--- EKSEKUSI KONTRAK INTERFACE ---");
         for (Transportasi moda : daftarPerjalanan) {
             moda.bergerak();
-            // Type-casting aman ke interface Pembayaran karena seluruh armada mengimplementasikannya
+
             if (moda instanceof Pembayaran) {
                 ((Pembayaran) moda).bayar();
             }

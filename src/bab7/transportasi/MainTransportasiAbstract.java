@@ -11,7 +11,7 @@ public class MainTransportasiAbstract {
 
         System.out.print("Masukkan jarak perjalanan Anda (dalam km): ");
         double jarakUser = scanner.nextDouble();
-        scanner.nextLine(); // Membersihkan karakter newline
+        scanner.nextLine();
 
         daftarArmada.add(new Taksi("BlueBird Sedan", 4, jarakUser, 8000.0, 4500.0));
         daftarArmada.add(new Bus("Suroboyo Bus", 45, jarakUser, "Bus Kota BRT", 5000.0));

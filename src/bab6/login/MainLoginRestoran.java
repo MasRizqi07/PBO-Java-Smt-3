@@ -7,7 +7,6 @@ import java.util.Scanner;
 public class MainLoginRestoran {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        // Bab IV: HashMap menyimpan akun dengan key username & value objek polimorfik
         HashMap<String, PenggunaRestoran> databaseUser = new HashMap<>();
         ArrayList<String> logSesi = new ArrayList<>();
 
@@ -21,7 +20,6 @@ public class MainLoginRestoran {
         int percobaan = 0;
         boolean loginBerhasil = false;
 
-        // Bab III: Perulangan while untuk batas percobaan login
         while (percobaan < 3 && !loginBerhasil) {
             System.out.print("\nMasukkan Username : ");
             String uname = scanner.nextLine();
@@ -32,7 +30,6 @@ public class MainLoginRestoran {
                 continue;
             }
 
-            // Bab VI: Referensi Superclass menampung objek Subclass (Dynamic Polymorphism)
             PenggunaRestoran pengguna = databaseUser.get(uname);
 
             System.out.print("Masukkan Password : ");
@@ -47,7 +44,6 @@ public class MainLoginRestoran {
             }
             String tokenKhusus = scanner.nextLine();
 
-            // Eksekusi method overriding sesuai instance aktual saat runtime
             if (pengguna.prosesLogin(pass, tokenKhusus)) {
                 pengguna.tampilkanHakAkses();
                 logSesi.add("User [" + pengguna.getUsername() + "] login sebagai " + pengguna.getPeran());

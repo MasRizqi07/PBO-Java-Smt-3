@@ -13,7 +13,8 @@ public class Bus implements Transportasi, Pembayaran {
 
     @Override
     public void bergerak() {
-        System.out.println("[BUS - " + namaArmada + "] Beroperasi menyusuri koridor halte sejauh " + jarakKm + " " + SATUAN_JARAK + ".");
+        System.out.println("[BUS - " + namaArmada + "] Beroperasi menyusuri koridor halte sejauh " + jarakKm + " "
+                + SATUAN_JARAK + ".");
     }
 
     @Override

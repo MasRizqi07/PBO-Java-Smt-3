@@ -5,7 +5,8 @@ public class KeretaApi extends Transportasi {
     private double tarifPerKm;
     private double biayaReservasiKursi;
 
-    public KeretaApi(String nama, int kapasitas, double jarakTempuhKm, String kelasGerbong, double tarifPerKm, double biayaReservasiKursi) {
+    public KeretaApi(String nama, int kapasitas, double jarakTempuhKm, String kelasGerbong, double tarifPerKm,
+            double biayaReservasiKursi) {
         super(nama, kapasitas, jarakTempuhKm);
         this.kelasGerbong = kelasGerbong;
         this.tarifPerKm = tarifPerKm;
@@ -14,7 +15,8 @@ public class KeretaApi extends Transportasi {
 
     @Override
     public void caraPemesanan() {
-        System.out.println("Pemesanan    : Wajib booking tiket & pilih nomor kursi (" + kelasGerbong + ") via aplikasi KAI Access / loket stasiun.");
+        System.out.println("Pemesanan    : Wajib booking tiket & pilih nomor kursi (" + kelasGerbong
+                + ") via aplikasi KAI Access / loket stasiun.");
     }
 
     @Override

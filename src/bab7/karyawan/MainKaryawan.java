@@ -18,14 +18,14 @@ public class MainKaryawan {
         if (pilih.equalsIgnoreCase("y")) {
             System.out.print("Jenis Shift (1. Shift Pagi | 2. Shift Malam): ");
             int jenisShift = scanner.nextInt();
-            scanner.nextLine(); // Bersihkan buffer newline
+            scanner.nextLine();
 
             System.out.print("Nama Karyawan : ");
             String nama = scanner.nextLine();
             System.out.print("ID Karyawan   : ");
             String id = scanner.nextLine();
             System.out.print("Status Aktif? (true/false): ");
-            Boolean aktif = scanner.nextBoolean(); // Wrapper Class Boolean
+            Boolean aktif = scanner.nextBoolean();
             scanner.nextLine();
 
             if (jenisShift == 1) {

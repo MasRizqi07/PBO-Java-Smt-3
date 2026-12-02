@@ -13,7 +13,8 @@ public class KeretaApi implements Transportasi, Pembayaran {
 
     @Override
     public void bergerak() {
-        System.out.println("[KERETA API - " + namaArmada + "] Melaju di jalur rel antar-kota sejauh " + jarakKm + " " + SATUAN_JARAK + ".");
+        System.out.println("[KERETA API - " + namaArmada + "] Melaju di jalur rel antar-kota sejauh " + jarakKm + " "
+                + SATUAN_JARAK + ".");
     }
 
     @Override

@@ -3,7 +3,6 @@ package bab7.transportasi;
 public abstract class Transportasi {
     private static int totalArmada = 0;
 
-    // Atribut sesuai soal dengan proteksi encapsulation
     protected String nama;
     protected int kapasitas;
     private double jarakTempuhKm;
@@ -43,17 +42,15 @@ public abstract class Transportasi {
         return totalArmada;
     }
 
-    // Bab VII: Method abstract yang wajib diimplementasikan subclass
     public abstract void caraPemesanan();
+
     public abstract double hitungTarif();
 
-    // Bab VI: Method Overloading pada abstract class
     public double hitungTarif(double persenDiskon) {
         double tarifNormal = hitungTarif();
         return tarifNormal - (tarifNormal * (persenDiskon / 100.0));
     }
 
-    // Method non-abstract untuk merangkum informasi
     public void tampilkanRincian() {
         System.out.println("Armada       : " + nama + " (Kapasitas: " + kapasitas + " penumpang)");
         System.out.printf("Jarak Tempuh : %.1f km%n", jarakTempuhKm);

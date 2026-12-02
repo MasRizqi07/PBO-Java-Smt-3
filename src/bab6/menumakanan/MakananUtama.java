@@ -1,12 +1,11 @@
 package bab6.menumakanan;
 
 public class MakananUtama extends MenuMakanan {
-    // Atribut khusus MakananUtama
     private int levelPedas;
     private String paketNasi;
 
     public MakananUtama(String kodeMenu, String namaMenu, double hargaDasar, int levelPedas, String paketNasi) {
-        super(kodeMenu, namaMenu, hargaDasar); // Bab VI: Memanggil constructor superclass
+        super(kodeMenu, namaMenu, hargaDasar);
         this.levelPedas = levelPedas;
         this.paketNasi = paketNasi;
     }
@@ -19,7 +18,6 @@ public class MakananUtama extends MenuMakanan {
         return paketNasi;
     }
 
-    // Bab VI: Dynamic Polymorphism (Overriding)
     @Override
     public void tampilkanInfo() {
         System.out.print("[MAKANAN UTAMA] ");

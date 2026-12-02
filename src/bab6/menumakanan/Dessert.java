@@ -1,7 +1,6 @@
 package bab6.menumakanan;
 
 public class Dessert extends MenuMakanan {
-    // Atribut khusus Dessert
     private int jumlahKalori;
     private String toppingUtama;
 

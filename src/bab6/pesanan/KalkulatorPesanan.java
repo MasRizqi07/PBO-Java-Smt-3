@@ -6,9 +6,7 @@ import java.util.HashMap;
 public class KalkulatorPesanan {
     private static int nomorStrukCounter = 100;
     private String namaPemesan;
-    // Bab V: Relasi Aggregation (HAS-A)
     private ArrayList<ItemPesanan> daftarItem;
-    // Bab IV: HashMap tarif ongkir berdasarkan zona
     private HashMap<String, Double> tarifZona;
 
     public KalkulatorPesanan(String namaPemesan) {
@@ -41,22 +39,15 @@ public class KalkulatorPesanan {
         return tarifZona.getOrDefault(kodeZona.toUpperCase(), 3500.0);
     }
 
-    // =========================================================================
-    // BAB VI: METHOD OVERLOADING (Static Polymorphism)
-    // =========================================================================
-
-    // 1. Overloading Dine-In: 3 parameter double (subtotal + pajak PB1 + service charge)
     public double hitungTotalBiaya(double subtotal, double persenPajak, double biayaLayananMeja) {
         double nominalPajak = subtotal * (persenPajak / 100.0);
         return subtotal + nominalPajak + biayaLayananMeja;
     }
 
-    // 2. Overloading Take Away: 2 parameter double (subtotal + biaya kemasan box)
     public double hitungTotalBiaya(double subtotal, double biayaKemasan) {
         return subtotal + biayaKemasan;
     }
 
-    // 3. Overloading Delivery: 4 parameter double (subtotal + jarak * tarif - diskon ongkir)
     public double hitungTotalBiaya(double subtotal, double jarakKm, double tarifPerKm, double diskonOngkir) {
         double ongkosKirim = (jarakKm * tarifPerKm) - diskonOngkir;
         if (ongkosKirim < 0) {
@@ -65,7 +56,6 @@ public class KalkulatorPesanan {
         return subtotal + ongkosKirim;
     }
 
-    // 4. Overloading berdasarkan tipe data berbeda (ArrayList & String)
     public double hitungTotalBiaya(ArrayList<ItemPesanan> keranjang, String kodePromoMember) {
         double total = 0;
         for (ItemPesanan ip : keranjang) {

@@ -51,7 +51,6 @@ public class PenggunaRestoran {
         return jumlahSesiAktif;
     }
 
-    // Method yang akan di-override oleh masing-masing jenis pengguna
     public boolean prosesLogin(String inputPassword, String kredensialTambahan) {
         return cekPassword(inputPassword);
     }
